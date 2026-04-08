@@ -15479,3 +15479,40 @@ START: Footer CSS
 }
 
 /*# sourceMappingURL=main.css.map */
+
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 120px;
+    right: 50px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.whatsapp-float:hover {
+    background-color: #128C7E;
+    color: #FFF;
+    transform: scale(1.1);
+}
+@media only screen and (max-width: 767px) {
+  .whatsapp-float {
+      bottom: 90px;
+      right: 20px;
+      width: 50px;
+      height: 50px;
+      font-size: 25px;
+  }
+}
+
